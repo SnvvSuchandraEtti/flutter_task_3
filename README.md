@@ -1,16 +1,9 @@
-# uiscreen1
+# Flutter Task 3: Profile and Navigation
 
-A new Flutter project.
+**Type:** Practice · UI exercise
 
-## Getting Started
+A Flutter exercise for building profile screens, a navigation bar and reusable widgets.
 
-This project is a starting point for a Flutter application.
+## Where to start
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Start with [lib/main.dart](lib/main.dart), [lib/profile.dart](lib/profile.dart) and [lib/navbar.dart](lib/navbar.dart). This is an interface exercise, not a released app.
