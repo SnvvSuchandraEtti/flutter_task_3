@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/hero-banner.svg" alt="LinguaPath — Interactive Spanish Course Progress Demo" width="100%" />
+</p>
+
 # LinguaPath — Spanish Course Progress Demo (`flutter_task_3`)
 
 **Type:** Interactive Mobile UI Demo · Flutter / Dart
