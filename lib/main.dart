@@ -1,23 +1,16 @@
-import 'package:flutter/material.dart';
-import 'package:uiscreen1/navbar.dart';
-import 'package:uiscreen1/profile.dart';
 import 'package:device_preview/device_preview.dart';
 import 'package:flutter/foundation.dart' show kReleaseMode;
-
-// void main() {
-//   runApp(const MyApp());
-// }
-
+import 'package:flutter/material.dart';
+import 'package:uiscreen1/navbar.dart';
 
 void main() {
   runApp(
-      DevicePreview(
-        enabled: !kReleaseMode, // Enable DevicePreview in debug mode
-        builder: (context) => MyApp(), // Launch MyApp
-      ),
+    DevicePreview(
+      enabled: !kReleaseMode,
+      builder: (context) => const MyApp(),
+    ),
   );
 }
-
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
@@ -25,32 +18,15 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      title: 'LinguaPath — Course Progress Demo',
       debugShowCheckedModeBanner: false,
-          useInheritedMediaQuery: true,
-          locale: DevicePreview.locale(context), // For DevicePreview
-          builder: DevicePreview.appBuilder, 
+      locale: DevicePreview.locale(context),
+      builder: DevicePreview.appBuilder,
       theme: ThemeData(
-        primarySwatch: Colors.blue,
-        fontFamily: 'Poppins',
+        colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFFE07A18)),
+        useMaterial3: true,
       ),
-      home: NavBar(),
+      home: const NavBar(),
     );
   }
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
